@@ -1,0 +1,97 @@
+/* Background */
+.weather-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #e2e8f0;
+}
+
+/* Heading */
+.weather-container h1 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #f8fafc;
+  letter-spacing: 1px;
+}
+
+/* Form */
+.search-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 300px;
+  margin-bottom: 20px;
+}
+
+/* Card container */
+.card-container {
+  margin-top: 20px;
+}
+
+/* Card styling (MUI override feel) */
+.MuiCard-root {
+  background: rgba(15, 23, 42, 0.8) !important;
+  color: #e2e8f0 !important;
+  backdrop-filter: blur(10px);
+  border-radius: 16px !important;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6) !important;
+
+}
+
+/* Typography inside card */
+.MuiTypography-root {
+  color: #e2e8f0 !important;
+}
+
+/* Input field */
+.MuiOutlinedInput-root {
+  background-color: #020617 !important;
+  color: #e2e8f0 !important;
+  border-radius: 10px;
+}
+
+/* Input border */
+.MuiOutlinedInput-notchedOutline {
+  border-color: #334155 !important;
+}
+
+/* Input focus */
+.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #6366f1 !important;
+}
+
+/* Label */
+.MuiInputLabel-root {
+  color: #94a3b8 !important;
+}
+
+/* Button */
+.MuiButton-contained {
+  background: linear-gradient(135deg, #6366f1, #4f46e5) !important;
+  border-radius: 10px !important;
+  font-weight: bold;
+}
+
+.MuiButton-contained:hover {
+  background: linear-gradient(135deg, #4f46e5, #4338ca) !important;
+}
+
+/* Smooth animation */
+.card-container {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
